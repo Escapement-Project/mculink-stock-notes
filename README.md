@@ -1,7 +1,7 @@
 # mculink-stock-notes
 
-What NXP's stock CMSIS-DAP firmware for the MCU-Link does, as seen from outside: over USB and
-through NXP's own host tools. The Escapement Project's firmware, mculink-verge, replaces it,
+What NXP's stock CMSIS-DAP firmware for the MCU-Link does, as seen from outside: over USB, on
+the SWD wire, and through NXP's own host tools. The Escapement Project's firmware, mculink-verge, replaces it,
 and these notes are what that work learned about the firmware it replaces.
 
 Everything here was observed on running units. Nothing comes from reading NXP's firmware image,
@@ -10,6 +10,8 @@ and every entry says how it was observed.
 - [identity.md](identity.md): how stock identifies itself over USB, in `DAP_Info`, and to vendor
   commands.
 - [updating.md](updating.md): the bootloader, with the ISP jumper and without it.
+- [wire.md](wire.md): the SWD clock stock puts on the wire against the one asked for, and where it
+  misreads.
 - `pro-2026-10-20/`: the MCU-Link Pro on stock V3.172: its USB configuration, its CDC notification
   endpoints, and loopbacks through both of its serial ports. Descriptors from `lsusb -v`, traffic
   from usbmon.
