@@ -1,0 +1,10 @@
+interface 2 /dev/ttyACM0 at 115200 baud: 11520 of 11520 bytes back, identical
+interface 2 /dev/ttyACM0 at 1000000 baud: 100000 of 100000 bytes back, identical
+interface 2 /dev/ttyACM0 at 3000000 baud: 300000 of 300000 bytes back, identical
+interface 4 /dev/ttyACM1 at 115200 baud: 11520 of 11520 bytes back, identical
+interface 4 /dev/ttyACM1 at 1000000 baud: 100000 of 100000 bytes back, identical
+interface 4 /dev/ttyACM1 at 3000000 baud: 300000 of 300000 bytes back, identical
+exit 0
+interface 2 /dev/ttyACM0 at 3000000 baud, all ports at once: 300000 of 300000 bytes back, identical
+interface 4 /dev/ttyACM1 at 3000000 baud, all ports at once: 300000 of 300000 bytes back, identical
+exit 0

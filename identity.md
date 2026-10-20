@@ -1,0 +1,57 @@
+# How stock identifies itself
+
+NXP's CMSIS-DAP firmware V3.172, on the plain MCU-Link and on the MCU-Link Pro. Each entry says how
+it was observed: over USB with descriptors (`lsusb -v`), with `DAP_Info`, or by sending a command
+and reading the reply.
+
+## USB
+
+- **VID:PID `1fc9:0143`** on both boards while the firmware runs (`lsusb`). The bootloader is
+  another pair: see [updating.md](updating.md).
+- **The serial is NXP's 13-character string**, for example `QK7RM2VTX8D41` and `N4PDLW9HYMBKE`
+  (`lsusb -v`, `DAP_Info` 0x03).
+- **The USB product string carries the straps.** The plain board says `MCU-LINK (r0FB) CMSIS-DAP
+  V3.172` and the Pro `MCU-LINK Pro (r1CF) CMSIS-DAP V3.172`. The `rXXX` is the straps as a number:
+  each feature jumper clears one bit, and the Pro has 0x100 set (`jumpers-2026-10-20/`).
+- **The Pro reports `bcdDevice` 3.37** and runs at high speed (`pro-2026-10-20/lsusb-v.txt`).
+- **The CMSIS-DAP v2 interface is named after the product**, for example `MCU-LINK (r0FB)
+  CMSIS-DAP V3.172`. A host looking for CMSIS-DAP has to match on the part of the name the
+  specification requires (`lsusb -v`).
+- **Interfaces and endpoints depend on the board and on the jumpers.** The tables are in
+  `pro-2026-10-20/README.md` and `jumpers-2026-10-20/README.md`.
+
+## `DAP_Info`
+
+On the plain board `QK7RM2VTX8D41`, read field by field over the bulk interface
+(`jumpers-2026-10-20/plain-none.txt`, which has the raw replies):
+
+| field | stock answers |
+| --- | --- |
+| 0x01 vendor | `NXP Semiconductors` |
+| 0x02 product | `MCU-Link CMSIS-DAP V3.172`, without the straps the USB string carries |
+| 0x03 serial | the USB serial |
+| 0x04 protocol version | `2.1.1` |
+| 0x05 to 0x08, the target strings | empty |
+| 0x09 firmware version | `3.172` |
+| 0xF0 capabilities | `37 01` |
+| 0xF1 test domain timer | 150 MHz |
+| 0xFD SWO trace buffer | 4096 bytes |
+| 0xFE packet count | 8 |
+| 0xFF packet size | 512 |
+
+All the fields as both boards answered them, with each jumper fitted, are in
+`jumpers-2026-10-20/*.txt`.
+
+## Vendor commands
+
+Sent over the bulk interface and their replies read back:
+
+| sent | stock answers |
+| --- | --- |
+| `80` | `80 00 01 0f` |
+| `81` | `81 00 01` |
+| `81 01` | `81 00 01`, then the unit restarts into its bootloader: see [updating.md](updating.md) |
+| `82` | `82`, the bare echo with no payload (on the Pro, 2026-10-20) |
+
+None of them is documented, and no host here needs `80` or `81`. Because stock echoes `82` with
+nothing after it, a host can send `82` to any unit and tell stock from a firmware that answers it.

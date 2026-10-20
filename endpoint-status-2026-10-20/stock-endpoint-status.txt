@@ -1,0 +1,14 @@
+N4PDLW9HYMBKE interface 2 endpoint 0x86 GET_STATUS: array('B', [0, 0])
+N4PDLW9HYMBKE interface 2 endpoint 0x86 CLEAR_FEATURE(ENDPOINT_HALT): 0
+N4PDLW9HYMBKE interface 3 endpoint 0x83 GET_STATUS: array('B', [0, 0])
+N4PDLW9HYMBKE interface 3 endpoint 0x83 CLEAR_FEATURE(ENDPOINT_HALT): 0
+Traceback (most recent call last):
+  File "endpoint_status.py", line 38, in <module>
+    device.attach_kernel_driver(owner)
+  File "<venv>/lib/python3.12/site-packages/usb/core.py", line 1144, in attach_kernel_driver
+    self._ctx.backend.attach_kernel_driver(
+  File "<venv>/lib/python3.12/site-packages/usb/backend/libusb1.py", line 928, in attach_kernel_driver
+    _check(self.lib.libusb_attach_kernel_driver(dev_handle.handle, intf))
+  File "<venv>/lib/python3.12/site-packages/usb/backend/libusb1.py", line 604, in _check
+    raise USBError(_strerror(ret), ret, _libusb_errno[ret])
+usb.core.USBError: [Errno 2] Entity not found
