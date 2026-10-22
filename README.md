@@ -23,3 +23,7 @@ and every entry says how it was observed.
 The units were a plain MCU-Link and an MCU-Link Pro, both on stock V3.172 as LinkServer installs
 it. The scripts in each directory are the ones that took the observations. `observe.py` uses
 mculink-verge's `tools/dap.py`, from a checkout beside this one.
+
+## Licence
+
+Apache-2.0, in `LICENSE`.
