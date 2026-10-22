@@ -10,11 +10,14 @@ Descriptors from lsusb, every DAP_Info field, then DAP_Connect on each port and 
 can move a target pin without one, each reply in hex. Nothing here writes to the target beyond a
 line reset and a pin read; DAP_ResetTarget is sent last.
 """
+import os
 import subprocess
 import sys
+from pathlib import Path
 
-# mculink-verge's tools/dap.py, from a checkout beside this repository.
-sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[2] / "mculink-verge" / "tools"))
+# mculink-verge's tools/dap.py, from a checkout beside this repository or the one MCULINK_VERGE names.
+firmware = Path(os.environ.get("MCULINK_VERGE", Path(__file__).resolve().parents[2] / "mculink-verge"))
+sys.path.insert(0, str(firmware / "tools"))
 from dap import find  # noqa: E402
 
 serial, label = sys.argv[1], sys.argv[2]
