@@ -1,12 +1,12 @@
-# What stock answers about an endpoint it lacks (2026-10-20)
+# Stock responses for an unsupported endpoint (2026-10-20)
 
 Observed over USB: `endpoint_status.py <serial> <endpoint>` sends GET_STATUS and
-CLEAR_FEATURE(ENDPOINT_HALT) to one endpoint, through the interface that owns it. Output in
+CLEAR_FEATURE(ENDPOINT_HALT) through the endpoint's interface. Output is in
 `stock-endpoint-status.txt`.
 
 The MCU-Link Pro `N4PDLW9HYMBKE` on stock V3.172, no jumpers, answers GET_STATUS for 0x86, a
-notification endpoint past its controller's EP5, with `00 00` (not halted), and acknowledges
-CLEAR_FEATURE(ENDPOINT_HALT), exactly as for its real 0x83. It does not answer with a Request
+notification endpoint beyond the controller's EP5, with `00 00` (not halted). It acknowledges
+CLEAR_FEATURE(ENDPOINT_HALT), as it does for endpoint 0x83. It does not return a Request
 Error.
 
 The traceback at the end of the output is the script failing to reattach a kernel driver: detaching

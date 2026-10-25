@@ -24,12 +24,11 @@ microframes, 4.1 s.
 
 ## The notification endpoints in use (`usbmon-vcom-open.txt`, `usbmon-vcom-13s.txt`)
 
-Opening `ttyACM0` (VCOM) and holding it 13 s: cdc_acm submits one interrupt IN on EP6, which stays
-pending, no data and no error, until the close kills it (-2). The same for `ttyACM1` on EP7 over 2 s.
-A missing handshake would have completed it with a protocol error after the host's retries, so on
-this host (xHCI, Linux 7.2) the phantom endpoints look like ones with nothing to send. usbmon does
-not show tokens, so whether the controller NAKs EP6 or something else happens on the wire is not
-seen.
+With `ttyACM0` (VCOM) open for 13 s, cdc_acm submitted one interrupt IN on EP6. It stayed pending
+without data or errors until closing the port cancelled it (-2). The same happened on `ttyACM1`
+with EP7 over 2 s. A missing handshake would have produced a protocol error after the host's
+retries. On this host (xHCI, Linux 7.2), the unsupported endpoints behaved like idle endpoints.
+usbmon does not show tokens, so these captures do not establish whether the controller NAKs EP6.
 
 ## Loopbacks on stock (`loopback.py`, `loopback-stock.txt`, `usbmon-loopback.txt.xz`)
 
@@ -41,7 +40,7 @@ to pin 5 (VCOM2, unbuffered). One second of random bytes per rate:
 | VCOM, `ttyACM0`, interface 2 | identical | identical | identical | identical |
 | VCOM2, `ttyACM1`, interface 4 | identical | identical | identical | identical |
 
-The very first run, taken as the wiring was finished, returned nothing on VCOM and 17 bytes too
-many on VCOM2 at 115200; every run after it was clean. Throughout, each open submitted one
-notification read on EP6 or EP7, and each completed only at the close (-2): never data, never an
-error, with both ports carrying data.
+The first run, taken as wiring was completed, returned no data on VCOM and 17 extra bytes on VCOM2
+at 115200 baud. Every later run passed. Each port open submitted one notification read on EP6 or
+EP7. Those reads completed only when the port closed (-2), without data or errors, even while
+both serial ports carried data.
