@@ -1,8 +1,8 @@
 # How stock identifies itself
 
-NXP's CMSIS-DAP firmware V3.172, on the plain MCU-Link and on the MCU-Link Pro. Each entry says how
-it was observed: over USB with descriptors (`lsusb -v`), with `DAP_Info`, or by sending a command
-and reading the reply.
+NXP's CMSIS-DAP firmware V3.172, on the plain MCU-Link and on the MCU-Link Pro, and V3.174 on the
+Pro for the vendor commands. Each entry says how it was observed: over USB with descriptors
+(`lsusb -v`), with `DAP_Info`, or by sending a command and reading the reply.
 
 ## USB
 
@@ -44,14 +44,19 @@ All the fields as both boards answered them, with each jumper fitted, are in
 
 ## Vendor commands
 
-Sent over the bulk interface and their replies read back:
+Each sent over the bulk interface and its reply read back: V3.172 on 2026-10-20, and V3.174 on the
+Pro on 2026-11-03, every id from `80` to `9F` with nothing after it
+(`vendor-ids-2026-11-03/`).
 
-| sent | stock answers |
-| --- | --- |
-| `80` | `80 00 01 0f` |
-| `81` | `81 00 01` |
-| `81 01` | `81 00 01`, then the unit restarts into its bootloader: see [updating.md](updating.md) |
-| `82` | `82`, the bare echo with no payload (on the Pro, 2026-10-20) |
+| sent | V3.172 answers | V3.174 on the Pro answers |
+| --- | --- | --- |
+| `80` | `80 00 01 0f` | `80 00 01 11` |
+| `81` | `81 00 01` | `81 00 01` |
+| `81 01` | `81 00 01`, then the unit restarts into its bootloader: see [updating.md](updating.md) | not sent |
+| `82` | `82`, with nothing after it (on the Pro) | `82 00 01` |
+| `83` to `9F` | not sent | the id, with nothing after it |
 
-None of them is documented, and no host here needs `80` or `81`. Because stock echoes `82` with
-nothing after it, a host can send `82` to any unit and tell stock from a firmware that answers it.
+None of them is documented, and no host here needs `80` or `81`. On V3.174, `DAP_Info` answered
+normally after every one of them. The replies change between releases: `82` gained a payload in
+V3.174. A host that sends `82` to tell stock from another firmware has to check what the reply
+says, not how long it is.

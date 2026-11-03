@@ -18,9 +18,10 @@ and every entry says how it was observed.
   descriptors, every `DAP_Info` field, and replies to pin-control commands.
 - `endpoint-status-2026-10-20/`: the Pro's responses to requests for an endpoint beyond its
   controller's supported range.
+- `vendor-ids-2026-11-03/`: the Pro on stock V3.174, answering every vendor command id.
 
-The units were a standalone MCU-Link and an MCU-Link Pro, both running stock V3.172 from
-LinkServer. Each directory includes the scripts used to record its observations. `observe.py` uses
+The units were a standalone MCU-Link and an MCU-Link Pro, running stock V3.172 from LinkServer,
+and the Pro later on V3.174. Each directory includes the scripts used to record its observations. `observe.py` uses
 mculink-verge's `tools/dap.py`, from a checkout beside this one.
 
 ## Licence
