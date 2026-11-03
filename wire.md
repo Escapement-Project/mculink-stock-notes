@@ -8,7 +8,7 @@ mculink-bench.
 - **The clock on the wire is well under the clock asked for, and stops rising at 25 MHz asked.**
   It climbs in three steps: up to 8 MHz asked, 10 to 14, and 16 to 20. At 10 MHz asked the data
   bits run at about 6.4 MHz. From 25 MHz asked to 50 the wire is identical, period for period: data
-  bits at about 9.6 MHz for reads and 10.8 for writes.
+  bits at about 9.6 MHz for reads and 10.7 for writes.
 - **The acknowledge is clocked faster than the rest, and faster than asked.** At 10 MHz asked it
   runs at about 11.6 MHz, at 16 asked about 18.8. From 25 MHz asked, the request phase has the
   fastest period anywhere in a transfer, about 19 MHz, with the acknowledge close behind.
