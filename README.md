@@ -9,8 +9,9 @@ and every entry says how it was observed.
 - [identity.md](identity.md): how stock identifies itself over USB, in `DAP_Info`, and to vendor
   commands.
 - [updating.md](updating.md): the bootloader, with the ISP jumper and without it.
-- [wire.md](wire.md): measured and requested SWD clocks, and where stock
-  misreads.
+- [wire.md](wire.md): measured and requested SWD clocks, where stock misreads, and V3.174's
+  SWD and JTAG clocks.
+- [serial.md](serial.md): the Pro's two serial ports, looped back, on V3.172 and V3.174.
 - `pro-2026-10-20/`: the MCU-Link Pro on stock V3.172: its USB configuration, its CDC notification
   endpoints, and loopbacks through both of its serial ports. Descriptors from `lsusb -v`, traffic
   from usbmon.

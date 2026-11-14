@@ -42,6 +42,9 @@ On the plain board `QK7RM2VTX8D41`, read field by field over the bulk interface
 All the fields as both boards answered them, with each jumper fitted, are in
 `jumpers-2026-10-20/*.txt`.
 
+V3.174, on the plain board on 2026-11-14 (`dap.py info`), answered the same packet count and
+size, protocol version and capabilities.
+
 ## Vendor commands
 
 Each sent over the bulk interface and its reply read back: V3.172 on 2026-10-20, and V3.174 on the

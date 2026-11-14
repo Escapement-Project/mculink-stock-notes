@@ -1,4 +1,4 @@
-# What stock puts on the SWD wire
+# What stock puts on the wire
 
 Stock V3.172 on the plain MCU-Link, driving an MSPM0L1306 over SWD. Observed with a logic analyser
 on SWDIO and SWCLK at the target's pins, while a host sent the same commands at each requested
@@ -22,3 +22,21 @@ mculink-bench.
 - **Pipelined commands fail at 50 MHz asked.** With two or more commands queued, runs stop
   partway with an invalid acknowledge. With one command at a time, they do not. Hosts that queue
   commands, probe-rs among them, fail there too.
+
+## V3.174 on the MCU-Link Pro (2026-11-04)
+
+Stock V3.174 on the MCU-Link Pro, recorded at 1 GS/s by an MSO's digital leads at the target's
+pins: over SWD to an MSPM0L1306 LaunchPad, and over JTAG to a CC1312R1 LaunchPad. The recordings
+are in mculink-recordings' `2026-11-04/` (`stock-swd-reads`, `stock-jtag-probe-rs`,
+`stock-reads`).
+
+- **SWD writes are V3.172's, to the cycle:** from 25 MHz asked, data bits at 10.7 MHz.
+- **SWD reads run faster than V3.172's:** from 25 MHz asked, the read data at 10.0 MHz, one shorter
+  period before parity aside, against 9.6; at 10 MHz asked, 6.8 against 6.4. The firmware, the board
+  and the analyser all changed between the two recordings, so which one moved the reads is not
+  settled.
+- **JTAG's TCK is uneven.** At 1 MHz asked it runs at 0.95 MHz. At 10 MHz asked, in a 256 KiB read,
+  its rising edges come a median 186 ns apart (5.4 MHz), with the 5th to 95th percentiles at 140 and
+  233 ns. At 20 MHz asked and above, the attach's bursts run at a median 80 ns and end in a FAULT,
+  and probe-rs does not attach from 12.5 MHz asked.
+
