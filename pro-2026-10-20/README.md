@@ -1,6 +1,6 @@
-# The MCU-Link Pro on stock V3.172, observed over USB (2026-10-20)
+# The MCU-Link Pro on NXP's firmware V3.172, observed over USB (2026-10-20)
 
-Unit `N4PDLW9HYMBKE`, product string `MCU-LINK Pro (r1CF) CMSIS-DAP V3.172`, `bcdDevice` 3.37, at
+Probe `N4PDLW9HYMBKE`, product string `MCU-LINK Pro (r1CF) CMSIS-DAP V3.172`, `bcdDevice` 3.37, at
 high speed. No jumpers fitted. Observed behaviour only: descriptors with `lsusb -v` and traffic with
 usbmon.
 
@@ -28,9 +28,9 @@ With `ttyACM0` (VCOM) open for 13 s, cdc_acm submitted one interrupt IN on EP6. 
 without data or errors until closing the port cancelled it (-2). The same happened on `ttyACM1`
 with EP7 over 2 s. A missing handshake would have produced a protocol error after the host's
 retries. On this host (xHCI, Linux 7.2), the unsupported endpoints behaved like idle endpoints.
-usbmon does not show tokens, so these captures do not establish whether the controller NAKs EP6.
+usbmon does not show tokens, so these recordings do not establish whether the controller NAKs EP6.
 
-## Loopbacks on stock (`loopback.py`, `loopback-stock.txt`, `usbmon-loopback.txt.xz`)
+## Loopbacks on NXP's firmware (`loopback.py`, `loopback-stock.txt`, `usbmon-loopback.txt.xz`)
 
 J19 pin 8 jumpered to pin 9 (VCOM, through U14 and U15, VDD_IO_REF open so 3.3 V), and J26 pin 4
 to pin 5 (VCOM2, unbuffered). One second of random bytes per rate:

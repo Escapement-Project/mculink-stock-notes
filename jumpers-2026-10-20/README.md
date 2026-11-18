@@ -1,11 +1,11 @@
-# Stock V3.172 with each feature jumper, observed over USB (2026-10-20)
+# NXP's firmware V3.172 with each feature jumper, observed over USB (2026-10-20)
 
-The Pro `N4PDLW9HYMBKE` and the plain MCU-Link (`CJ3E7A91C2` running
-Verge, `QK7RM2VTX8D41` under stock) on stock V3.172, one jumper at a time, each fitted
-with USB unplugged. `observe.py <serial> <label>` recorded `lsusb -v`, every `DAP_Info` field and
-the replies to `DAP_Connect` and pin-control commands. The Pro's J7 was disconnected. The standalone
-board was connected to an MSPM0L1306, which returned no DPIDR in any run. We did not check its
-power; these observations did not need a responding target.
+The Pro `N4PDLW9HYMBKE` and the standalone MCU-Link, both on NXP's firmware V3.172, one jumper at a
+time, each fitted with USB unplugged. The standalone MCU-Link reports `QK7RM2VTX8D41` under NXP's
+firmware and `CJ3E7A91C2` running Verge. `observe.py <serial> <label>` recorded `lsusb -v`, every
+`DAP_Info` field and the replies to `DAP_Connect` and pin-control commands. The Pro's J7 was
+disconnected. The standalone board was connected to an MSPM0L1306, which returned no DPIDR in any
+run. We did not check its power; these observations did not need a responding target.
 
 | state | product | interfaces |
 | --- | --- | --- |
@@ -13,9 +13,9 @@ power; these observations did not need a responding target.
 | Pro, J14 VCOM off (`pro-j14.txt`) | `r18F` | 5: CMSIS-DAP v2 EP1, TRACE/POWER EP2, VCOM2 EP3 (notification 0x85), LPCSIO EP4 |
 | Pro, J13 SWD off (`pro-j13.txt`) | `r14F` | 6: HID "MCU-LINK NXP POWER" EP1, VCOM EP2 (0x85), VCOM2 EP3 (0x86), LPCSIO EP4. No CMSIS-DAP interface at all |
 | Pro, J15 USB-SIO off (`pro-j15.txt`) | `r1CB` | 6: CMSIS-DAP v2 EP1, TRACE/POWER EP2, VCOM EP3 (0x85), VCOM2 EP4 (0x86) |
-| plain, none (`plain-none.txt`) | `MCU-LINK (r0FB)` | 4: CMSIS-DAP v2 EP1, HID TRACE EP2, VCOM EP3 (notification 0x84) |
-| plain, J4 VCOM off (`plain-j4.txt`) | `r0BB` | 2: CMSIS-DAP v2 EP1, TRACE EP2 |
-| plain, J5 SWD off (`plain-j5.txt`) | `r07B` | 2: VCOM only. No CMSIS-DAP interface |
+| standalone, none (`plain-none.txt`) | `MCU-LINK (r0FB)` | 4: CMSIS-DAP v2 EP1, HID TRACE EP2, VCOM EP3 (notification 0x84) |
+| standalone, J4 VCOM off (`plain-j4.txt`) | `r0BB` | 2: CMSIS-DAP v2 EP1, TRACE EP2 |
+| standalone, J5 SWD off (`plain-j5.txt`) | `r07B` | 2: VCOM only. No CMSIS-DAP interface |
 
 Results:
 
@@ -25,10 +25,10 @@ Results:
   Pro's TRACE/POWER HID. The product string still contains "CMSIS-DAP". With the interface gone,
   `DAP_Connect` cannot be sent at all, so the commands section in `pro-j13.txt` and `plain-j5.txt`
   is empty.
-- Stock does not keep endpoint numbers fixed: it packs the data endpoints from EP1 up in interface
-  order, and gives each CDC notification the next IN number, real (0x84, 0x85) or past the
+- NXP's firmware does not keep endpoint numbers fixed: it packs the data endpoints from EP1 up in
+  interface order, and gives each CDC notification the next IN number, real (0x84, 0x85) or past the
   controller's EP5 (0x86, 0x87) as the count requires. All notification endpoints use interval 16.
 - The "rXXX" in the product string encodes the straps: each jumper clears one bit (J14 and
   J4 0x040, J13 0x080, J5 0x080, J15 0x004), and the Pro's has 0x100 set.
-- With no jumper fitted, stock answered `DAP_Connect` default with SWD, and every sequence and
-  `DAP_ResetTarget` with OK (`0a0001`: executed), on both boards.
+- With no jumper fitted, NXP's firmware answered `DAP_Connect` default with SWD, and every sequence
+  and `DAP_ResetTarget` with OK (`0a0001`: executed), on both boards.

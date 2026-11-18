@@ -1,8 +1,8 @@
-# What stock puts on the wire
+# What NXP's firmware puts on the wire
 
-Stock V3.172 on the plain MCU-Link, driving an MSPM0L1306 over SWD. Observed with a logic analyser
-on SWDIO and SWCLK at the target's pins, while a host sent the same commands at each requested
-clock (2026-10-20). The measurements themselves, and the tools that took them, are in
+NXP's firmware V3.172 on the standalone MCU-Link, driving an MSPM0L1306 over SWD. Observed with a
+logic analyser on SWDIO and SWCLK at the target's pins, while a host sent the same commands at each
+clock asked for (2026-10-20). The measurements themselves, and the tools that took them, are in
 mculink-bench.
 
 - **The clock on the wire is well under the clock asked for, and stops rising at 25 MHz asked.**
@@ -12,22 +12,22 @@ mculink-bench.
 - **The acknowledge is clocked faster than the rest, and faster than asked.** At 10 MHz asked it
   runs at about 11.6 MHz, at 16 asked about 18.8. From 25 MHz asked, the request phase has the
   fastest period anywhere in a transfer, about 19 MHz, with the acknowledge close behind.
-- **From 25 MHz asked, stock sometimes misreads an acknowledge, and the fault is the probe's.**
-  It happens when a second command is already queued behind the one on the wire. On the wire, every
-  misread transfer carries OK from the target and the right data. Each one follows a pause of
-  about 3 µs on the clock that launches the first acknowledge bit. After it, the clock that reads
-  the second bit comes short. The probe reports 3, which is OK read one bit late, and the clocks
-  that follow are its recovery from a protocol error, not data. Pauses at other positions read
-  correctly, and none misread at 20 MHz asked or below.
+- **From 25 MHz asked, NXP's firmware sometimes misreads an acknowledge, and the fault is the
+  probe's.** It happens when a second command is already queued behind the one on the wire. On the
+  wire, every misread transfer carries OK from the target and the right data. Each one follows a
+  pause of about 3 µs on the clock that launches the first acknowledge bit. After it, the clock that
+  reads the second bit comes short. The probe reports 3, which is OK read one bit late, and the
+  clocks that follow are its recovery from a protocol error, not data. Pauses at other positions
+  read correctly, and none misread at 20 MHz asked or below.
 - **Pipelined commands fail at 50 MHz asked.** With two or more commands queued, runs stop
   partway with an invalid acknowledge. With one command at a time, they do not. Hosts that queue
   commands, probe-rs among them, fail there too.
 
 ## V3.174 on the MCU-Link Pro (2026-11-04)
 
-Stock V3.174 on the MCU-Link Pro, recorded at 1 GS/s by an MSO's digital leads at the target's
-pins: over SWD to an MSPM0L1306 LaunchPad, and over JTAG to a CC1312R1 LaunchPad. The recordings
-are in mculink-recordings' `2026-11-04/` (`stock-swd-reads`, `stock-jtag-probe-rs`,
+NXP's firmware V3.174 on the MCU-Link Pro, recorded at 1 GS/s by an MSO's digital leads at the
+target's pins: over SWD to an MSPM0L1306 LaunchPad, and over JTAG to a CC1312R1 LaunchPad. The
+recordings are in mculink-recordings' `2026-11-04/` (`stock-swd-reads`, `stock-jtag-probe-rs`,
 `stock-reads`).
 
 - **SWD writes are V3.172's, to the cycle:** from 25 MHz asked, data bits at 10.7 MHz.
