@@ -1,0 +1,139 @@
+{
+  "usb_identities": [
+    {
+      "seconds": 0.0008,
+      "identity": [
+        20,
+        "1366:1060"
+      ]
+    },
+    {
+      "seconds": 0.673,
+      "identity": null
+    },
+    {
+      "seconds": 1.4345,
+      "identity": [
+        21,
+        "1366:1020"
+      ]
+    },
+    {
+      "seconds": 3.4624,
+      "identity": null
+    },
+    {
+      "seconds": 4.2515,
+      "identity": [
+        22,
+        "1366:1060"
+      ]
+    }
+  ],
+  "usb_hotplug": [
+    {
+      "seconds": 0.6729,
+      "action": "unbind",
+      "address": 20,
+      "product": "1366/1060/100"
+    },
+    {
+      "seconds": 0.6731,
+      "action": "remove",
+      "address": 20,
+      "product": "1366/1060/100"
+    },
+    {
+      "seconds": 1.4345,
+      "action": "add",
+      "address": 21,
+      "product": "1366/1020/100"
+    },
+    {
+      "seconds": 1.4358,
+      "action": "bind",
+      "address": 21,
+      "product": "1366/1020/100"
+    },
+    {
+      "seconds": 3.4627,
+      "action": "unbind",
+      "address": 21,
+      "product": "1366/1020/100"
+    },
+    {
+      "seconds": 3.4627,
+      "action": "remove",
+      "address": 21,
+      "product": "1366/1020/100"
+    },
+    {
+      "seconds": 4.2515,
+      "action": "add",
+      "address": 22,
+      "product": "1366/1060/100"
+    },
+    {
+      "seconds": 4.3249,
+      "action": "bind",
+      "address": 22,
+      "product": "1366/1060/100"
+    }
+  ],
+  "packet_counts_and_lengths": {
+    "20": {
+      "S 3 ep03": 7,
+      "S 3 ep03 bytes": 7,
+      "C 3 ep03": 7,
+      "C 3 ep03 bytes": 7,
+      "S 3 ep85": 11,
+      "S 3 ep85 bytes": 22528,
+      "C 3 ep85": 11,
+      "C 3 ep85 bytes": 493
+    },
+    "21": {
+      "S 2 ep80": 9,
+      "S 2 ep80 bytes": 1589,
+      "C 2 ep80": 9,
+      "C 2 ep80 bytes": 175,
+      "S 2 ep00": 1,
+      "S 2 ep00 bytes": 0,
+      "C 2 ep00": 1,
+      "C 2 ep00 bytes": 0,
+      "S 3 ep01": 118,
+      "S 3 ep01 bytes": 233478,
+      "C 3 ep01": 118,
+      "C 3 ep01 bytes": 233478,
+      "S 3 ep81": 4,
+      "S 3 ep81 bytes": 8192,
+      "C 3 ep81": 4,
+      "C 3 ep81 bytes": 116
+    },
+    "22": {
+      "S 2 ep80": 13,
+      "S 2 ep80 bytes": 2741,
+      "C 2 ep80": 13,
+      "C 2 ep80 bytes": 399,
+      "S 2 ep00": 3,
+      "S 2 ep00 bytes": 14,
+      "C 2 ep00": 3,
+      "C 2 ep00 bytes": 14,
+      "S 3 ep03": 20,
+      "S 3 ep03 bytes": 174,
+      "C 3 ep03": 20,
+      "C 3 ep03 bytes": 174,
+      "S 3 ep85": 25,
+      "S 3 ep85 bytes": 57344,
+      "C 3 ep85": 25,
+      "C 3 ep85 bytes": 9410
+    }
+  },
+  "errors": {
+    "20": {},
+    "21": {},
+    "22": {}
+  },
+  "monitor_queued": 0,
+  "monitor_dropped": 0,
+  "command_status": 0
+}

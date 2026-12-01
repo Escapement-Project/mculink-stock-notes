@@ -21,9 +21,12 @@ and every entry says how it was observed.
 - `endpoint-status-2026-10-20/`: the Pro's responses to requests for an endpoint beyond its
   controller's supported range.
 - `vendor-ids-2026-11-03/`: the Pro on V3.174, answering every vendor command id.
+- `jlink-2026-11-28/`: the Pro on the J-Link firmware that LinkServer ships: its USB interfaces,
+  request latency against Verge's, and SEGGER's own update as USB shows it.
 
-The probes were a standalone MCU-Link and an MCU-Link Pro, running V3.172 from LinkServer, and
-the Pro later on V3.174. Each directory includes the scripts used to record its observations.
+The CMSIS-DAP observations cover a standalone MCU-Link and an MCU-Link Pro running V3.172 from
+LinkServer, and the Pro later on V3.174. The observation directories include the scripts used
+to record their results.
 `observe.py` uses mculink-verge's `tools/dap.py`, from a checkout beside this one.
 
 ## Licence

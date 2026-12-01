@@ -1,0 +1,818 @@
+{
+  "devices": {
+    "22": "1366:1060"
+  },
+  "hotplug": [],
+  "transfers": [
+    {
+      "time_us": 30153,
+      "address": 22,
+      "urb": 1,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "01"
+    },
+    {
+      "time_us": 30212,
+      "address": 22,
+      "urb": 1,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30219,
+      "address": 22,
+      "urb": 3,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30241,
+      "address": 22,
+      "urb": 3,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 2
+    },
+    {
+      "time_us": 30244,
+      "address": 22,
+      "urb": 5,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30283,
+      "address": 22,
+      "urb": 5,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 112
+    },
+    {
+      "time_us": 30290,
+      "address": 22,
+      "urb": 7,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30337,
+      "address": 22,
+      "urb": 8,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "01"
+    },
+    {
+      "time_us": 30375,
+      "address": 22,
+      "urb": 8,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30402,
+      "address": 22,
+      "urb": 7,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 2
+    },
+    {
+      "time_us": 30407,
+      "address": 22,
+      "urb": 11,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30446,
+      "address": 22,
+      "urb": 11,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 112
+    },
+    {
+      "time_us": 30452,
+      "address": 22,
+      "urb": 13,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30491,
+      "address": 22,
+      "urb": 14,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "01"
+    },
+    {
+      "time_us": 30527,
+      "address": 22,
+      "urb": 14,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30553,
+      "address": 22,
+      "urb": 13,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 2
+    },
+    {
+      "time_us": 30558,
+      "address": 22,
+      "urb": 17,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30599,
+      "address": 22,
+      "urb": 17,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 112
+    },
+    {
+      "time_us": 30605,
+      "address": 22,
+      "urb": 19,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30628,
+      "address": 22,
+      "urb": 20,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "e8"
+    },
+    {
+      "time_us": 30645,
+      "address": 22,
+      "urb": 20,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30686,
+      "address": 22,
+      "urb": 19,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 30692,
+      "address": 22,
+      "urb": 23,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30695,
+      "address": 22,
+      "urb": 24,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "ed"
+    },
+    {
+      "time_us": 30720,
+      "address": 22,
+      "urb": 24,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30754,
+      "address": 22,
+      "urb": 23,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 32
+    },
+    {
+      "time_us": 30769,
+      "address": 22,
+      "urb": 27,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30772,
+      "address": 22,
+      "urb": 28,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "01"
+    },
+    {
+      "time_us": 30790,
+      "address": 22,
+      "urb": 28,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 30838,
+      "address": 22,
+      "urb": 27,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 2
+    },
+    {
+      "time_us": 30843,
+      "address": 22,
+      "urb": 31,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30871,
+      "address": 22,
+      "urb": 31,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 112
+    },
+    {
+      "time_us": 30877,
+      "address": 22,
+      "urb": 33,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 30881,
+      "address": 22,
+      "urb": 34,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 14
+    },
+    {
+      "time_us": 30913,
+      "address": 22,
+      "urb": 34,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 14
+    },
+    {
+      "time_us": 30979,
+      "address": 22,
+      "urb": 33,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 30982,
+      "address": 22,
+      "urb": 37,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31033,
+      "address": 22,
+      "urb": 37,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 512
+    },
+    {
+      "time_us": 31045,
+      "address": 22,
+      "urb": 39,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31048,
+      "address": 22,
+      "urb": 40,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 17
+    },
+    {
+      "time_us": 31079,
+      "address": 22,
+      "urb": 40,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 17
+    },
+    {
+      "time_us": 31131,
+      "address": 22,
+      "urb": 39,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31136,
+      "address": 22,
+      "urb": 43,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31143,
+      "address": 22,
+      "urb": 44,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 14
+    },
+    {
+      "time_us": 31168,
+      "address": 22,
+      "urb": 44,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 14
+    },
+    {
+      "time_us": 31270,
+      "address": 22,
+      "urb": 43,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31275,
+      "address": 22,
+      "urb": 47,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 8192
+    },
+    {
+      "time_us": 31604,
+      "address": 22,
+      "urb": 47,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 8192
+    },
+    {
+      "time_us": 31612,
+      "address": 22,
+      "urb": 49,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31615,
+      "address": 22,
+      "urb": 50,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 1,
+      "short_data": "f0"
+    },
+    {
+      "time_us": 31658,
+      "address": 22,
+      "urb": 50,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 1
+    },
+    {
+      "time_us": 31691,
+      "address": 22,
+      "urb": 49,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31697,
+      "address": 22,
+      "urb": 53,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31701,
+      "address": 22,
+      "urb": 54,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 5
+    },
+    {
+      "time_us": 31725,
+      "address": 22,
+      "urb": 54,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 5
+    },
+    {
+      "time_us": 31765,
+      "address": 22,
+      "urb": 53,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31780,
+      "address": 22,
+      "urb": 57,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31783,
+      "address": 22,
+      "urb": 58,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 17
+    },
+    {
+      "time_us": 31803,
+      "address": 22,
+      "urb": 58,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 17
+    },
+    {
+      "time_us": 31854,
+      "address": 22,
+      "urb": 57,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31860,
+      "address": 22,
+      "urb": 61,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31862,
+      "address": 22,
+      "urb": 62,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 17
+    },
+    {
+      "time_us": 31888,
+      "address": 22,
+      "urb": 62,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 17
+    },
+    {
+      "time_us": 31944,
+      "address": 22,
+      "urb": 61,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 31952,
+      "address": 22,
+      "urb": 65,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 31954,
+      "address": 22,
+      "urb": 66,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 14
+    },
+    {
+      "time_us": 31978,
+      "address": 22,
+      "urb": 66,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 14
+    },
+    {
+      "time_us": 32061,
+      "address": 22,
+      "urb": 65,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 92
+    },
+    {
+      "time_us": 32067,
+      "address": 22,
+      "urb": 69,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 32070,
+      "address": 22,
+      "urb": 70,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 17
+    },
+    {
+      "time_us": 32095,
+      "address": 22,
+      "urb": 70,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 17
+    },
+    {
+      "time_us": 32135,
+      "address": 22,
+      "urb": 69,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 4
+    },
+    {
+      "time_us": 32142,
+      "address": 22,
+      "urb": 73,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 32144,
+      "address": 22,
+      "urb": 74,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 14
+    },
+    {
+      "time_us": 32170,
+      "address": 22,
+      "urb": 74,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 14
+    },
+    {
+      "time_us": 32241,
+      "address": 22,
+      "urb": 73,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 92
+    },
+    {
+      "time_us": 42545,
+      "address": 22,
+      "urb": 77,
+      "event": "S",
+      "type": 3,
+      "endpoint": "85",
+      "status": -115,
+      "length": 2048
+    },
+    {
+      "time_us": 42551,
+      "address": 22,
+      "urb": 78,
+      "event": "S",
+      "type": 3,
+      "endpoint": "03",
+      "status": -115,
+      "length": 14
+    },
+    {
+      "time_us": 42622,
+      "address": 22,
+      "urb": 78,
+      "event": "C",
+      "type": 3,
+      "endpoint": "03",
+      "status": 0,
+      "length": 14
+    },
+    {
+      "time_us": 42705,
+      "address": 22,
+      "urb": 77,
+      "event": "C",
+      "type": 3,
+      "endpoint": "85",
+      "status": 0,
+      "length": 92
+    }
+  ],
+  "monitor_queued": 0,
+  "monitor_dropped": 0,
+  "command_status": 0
+}
