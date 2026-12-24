@@ -4,6 +4,9 @@ What NXP's CMSIS-DAP firmware for the MCU-Link does over USB, on the SWD wire an
 host tools. These notes call it stock. We wrote them while building `mculink-verge`, our
 replacement firmware.
 
+If you have an MCU-Link and want to know what Verge would change,
+[Verge's page](https://escapement-project.github.io/verge/) says it more simply.
+
 Everything here was observed on running probes. Nothing comes from reading NXP's firmware image,
 and every entry says how it was observed.
 
